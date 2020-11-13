@@ -19,7 +19,7 @@
  in this image i just made form to contain Student information with some of instruction in email form and the password!
 image for sighnup for the student![](https://github.com/nor4ham/Manar/blob/main/sighnupfram.jpg)
 
-# sighn up Teacher
+# **sighn up Teacher**
 ### the same here but for teacher form
 ![](https://github.com/nor4ham/Manar/blob/main/framsighnup.jpg)
 ***
@@ -29,7 +29,7 @@ image for sighnup for the student![](https://github.com/nor4ham/Manar/blob/main/
 ### here when the user put wrong format the jlabel will said wrong format please try again![](https://github.com/nor4ham/Manar/blob/main/wrong%20email.jpg)
 
 ***
-# admin portal form
+# The Home Page for  admin
  ## here i did admin portal form its just for for make access to the database if jlabel click by the user it must go to the another fram but we didnt do it now cuase it need data base ![](https://github.com/nor4ham/Manar/blob/main/admin%20portal.jpg)
 
 ***
@@ -60,3 +60,10 @@ The design of this page may change in the future. We will see what we do if we s
 ## Exit
 ![](https://github.com/nor4ham/Manar/blob/main/Exit.PNG)
 ### all this in one frame by use panel trick 
+# **team workers**
+### 1-Marwa
+worked on Logo Window and The Home Page for Teacher 
+### 2-Nourah 
+worked on Manar page and the Home Page for Student
+### 3-Raghad 
+worked on sign up student , sighn up Teacher ,and The Home Page for  admin
