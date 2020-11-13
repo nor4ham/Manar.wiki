@@ -33,15 +33,15 @@ image for sighnup for the student![](https://github.com/nor4ham/Manar/blob/main/
  ## here i did admin portal form its just for for make access to the database if jlabel click by the user it must go to the another fram but we didnt do it now cuase it need data base ![](https://github.com/nor4ham/Manar/blob/main/admin%20portal.jpg)
 
 ***
-# The Home Page for Teacher
+# **The Home Page for Teacher**
 ![](https://github.com/nor4ham/Manar/blob/main/TeacherHome.jpeg)
-# Add Course
+## Add Course
 ![](https://github.com/nor4ham/Manar/blob/main/AddCourse.jpeg)
-# View all cources
+## View all cources
 ![](https://github.com/nor4ham/Manar/blob/main/ViewCourse.jpeg)
-# Add a HomeWork
+## Add a HomeWork
 ![](https://github.com/nor4ham/Manar/blob/main/AddTask.jpeg)
-# Add a Material
+##  Add a Material
 ![](https://github.com/nor4ham/Manar/blob/main/AddMaterial.jpeg)
 # **The Home Page for Student**
 ![](https://github.com/nor4ham/Manar/blob/main/Home.PNG)
