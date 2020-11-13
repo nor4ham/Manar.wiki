@@ -5,7 +5,7 @@
 ![](https://github.com/nor4ham/Manar/blob/main/LogIn.PNG)
 ### some event by mouse make manar more fun
 ![](https://github.com/nor4ham/Manar/blob/main/LogIn%20ME.png)
-##About us 
+## About us
 ![](https://github.com/nor4ham/Manar/blob/main/aboutus.PNG)
 ## FAQs
 ![](https://github.com/nor4ham/Manar/blob/main/FAQs.PNG)
