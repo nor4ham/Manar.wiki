@@ -1,5 +1,5 @@
 # Manar
-# Windo Logo that appears once the program starts
+# Logo Window that appears once the program starts
 ![](https://github.com/nor4ham/Manar/blob/main/ManarLogo.png)
 ![](https://github.com/nor4ham/Manar/blob/main/LogIn.PNG)
 # sign up student
