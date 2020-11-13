@@ -19,3 +19,7 @@ image for sighnup for the student![](https://github.com/nor4ham/Manar/blob/main/
 ***
 # sighn up Teacher
 ### the same here but for teacher form![](https://github.com/nor4ham/Manar/blob/main/framsighnup.jpg)
+# The Home Page for Teacher
+![](https://github.com/nor4ham/Manar/blob/main/TeacherHome.jpeg)
+# Add Course
+![](https://github.com/nor4ham/Manar/blob/main/AddCourse.jpeg)
