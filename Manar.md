@@ -1,6 +1,7 @@
 # Manar
 # Logo Window that appears once the program starts
 ![](https://github.com/nor4ham/Manar/blob/main/ManarLogo.png)
+#Log In
 ![](https://github.com/nor4ham/Manar/blob/main/LogIn.PNG)
 # sign up student
  in this image i just made form to contain Student information with some of instruction in email form and the password!
