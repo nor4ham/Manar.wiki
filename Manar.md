@@ -1,8 +1,18 @@
 # Manar
 # Logo Window that appears once the program starts
 ![](https://github.com/nor4ham/Manar/blob/main/ManarLogo.png)
-#Log In
+# Manar page 
 ![](https://github.com/nor4ham/Manar/blob/main/LogIn.PNG)
+### some event by mouse make manar more fun
+![](https://github.com/nor4ham/Manar/blob/main/LogIn%20ME.png)
+##About us 
+![](https://github.com/nor4ham/Manar/blob/main/aboutus.PNG)
+## FAQs
+![](https://github.com/nor4ham/Manar/blob/main/FAQs.PNG)
+## Our Mission
+![](https://github.com/nor4ham/Manar/blob/main/ourMission.PNG)
+## Forgot Password
+![](https://github.com/nor4ham/Manar/blob/main/forgotPassword.PNG)
 # sign up student
  in this image i just made form to contain Student information with some of instruction in email form and the password!
 image for sighnup for the student![](https://github.com/nor4ham/Manar/blob/main/sighnupfram.jpg)
