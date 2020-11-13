@@ -59,4 +59,4 @@ The design of this page may change in the future. We will see what we do if we s
 ![](https://github.com/nor4ham/Manar/blob/main/my%20Schedule.PNG)
 ## Exit
 ![](https://github.com/nor4ham/Manar/blob/main/Exit.PNG)
-### all this in one page (frame) by use panel trick 
+### all this in one frame by use panel trick 
