@@ -3,7 +3,9 @@
 ![](https://github.com/nor4ham/Manar/blob/main/ManarLogo.png)
 # **Manar page** 
 ![](https://github.com/nor4ham/Manar/blob/main/LogIn.PNG)
-### some event by mouse make manar more fun
+###
+ some event by mouse make manar more fun
+### 
 ![](https://github.com/nor4ham/Manar/blob/main/LogIn%20ME.png)
 ## About us
 ![](https://github.com/nor4ham/Manar/blob/main/aboutus.PNG)
@@ -17,6 +19,9 @@
  in this image i just made form to contain Student information with some of instruction in email form and the password!
 image for sighnup for the student![](https://github.com/nor4ham/Manar/blob/main/sighnupfram.jpg)
 
+# sighn up Teacher
+### the same here but for teacher form
+![](https://github.com/nor4ham/Manar/blob/main/framsighnup.jpg)
 ***
 
 # Instruction
@@ -28,8 +33,6 @@ image for sighnup for the student![](https://github.com/nor4ham/Manar/blob/main/
  ## here i did admin portal form its just for for make access to the database if jlabel click by the user it must go to the another fram but we didnt do it now cuase it need data base ![](https://github.com/nor4ham/Manar/blob/main/admin%20portal.jpg)
 
 ***
-# sighn up Teacher
-### the same here but for teacher form![](https://github.com/nor4ham/Manar/blob/main/framsighnup.jpg)
 # The Home Page for Teacher
 ![](https://github.com/nor4ham/Manar/blob/main/TeacherHome.jpeg)
 # Add Course
