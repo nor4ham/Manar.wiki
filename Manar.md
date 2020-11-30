@@ -2,7 +2,7 @@
 **Manar Learn is an application for online teaching, learning, community building, and knowledge sharing. You can use any theory or model for teaching your online course because Manar Learn is open, flexible, and centered on student achievement.**
 # **team workers**
 ### 1-Marwa
-worked on Logo Window and The Home Page for Teacher 
+worked on Logo Window , The Home Page for Teacher and ER
 ### 2-Nourah 
 worked on Manar page and the Home Page for Student
 ### 3-Raghad 
