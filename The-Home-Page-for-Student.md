@@ -11,7 +11,7 @@
 ## my Schedule
 ![](https://github.com/nor4ham/Manar/blob/main/Myschedule_new.PNG)
 ### Material
-![](https://github.com/nor4ham/Manar/blob/main/Material_new.PNG)
+![](https://github.com/nor4ham/Manar/blob/main/mmmmmmmmmm.PNG)
 ## Exit
 ![](https://github.com/nor4ham/Manar/blob/main/Exit.PNG)
 ### all this in one frame by use panel trick 
