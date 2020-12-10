@@ -1,0 +1,1 @@
+![](https://github.com/nor4ham/Manar/blob/main/schma.PNG)
